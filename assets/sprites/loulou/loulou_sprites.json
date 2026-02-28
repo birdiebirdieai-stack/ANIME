@@ -1,0 +1,459 @@
+{
+  "character": "loulou",
+  "animations": {
+    "idle": {
+      "frames": [
+        {
+          "file": "loulou_idle_00.png",
+          "size": [
+            140,
+            288
+          ]
+        },
+        {
+          "file": "loulou_idle_01.png",
+          "size": [
+            144,
+            288
+          ]
+        },
+        {
+          "file": "loulou_idle_02.png",
+          "size": [
+            98,
+            288
+          ]
+        },
+        {
+          "file": "loulou_idle_03.png",
+          "size": [
+            97,
+            288
+          ]
+        },
+        {
+          "file": "loulou_idle_04.png",
+          "size": [
+            139,
+            288
+          ]
+        },
+        {
+          "file": "loulou_idle_05.png",
+          "size": [
+            135,
+            288
+          ]
+        }
+      ],
+      "fps": 3,
+      "loop": true
+    },
+    "walk_side": {
+      "frames": [
+        {
+          "file": "loulou_walk_side_00.png",
+          "size": [
+            121,
+            226
+          ]
+        },
+        {
+          "file": "loulou_walk_side_01.png",
+          "size": [
+            165,
+            226
+          ]
+        },
+        {
+          "file": "loulou_walk_side_02.png",
+          "size": [
+            112,
+            202
+          ]
+        },
+        {
+          "file": "loulou_walk_side_03.png",
+          "size": [
+            109,
+            204
+          ]
+        },
+        {
+          "file": "loulou_walk_side_04.png",
+          "size": [
+            105,
+            201
+          ]
+        },
+        {
+          "file": "loulou_walk_side_05.png",
+          "size": [
+            104,
+            202
+          ]
+        },
+        {
+          "file": "loulou_walk_side_06.png",
+          "size": [
+            101,
+            201
+          ]
+        },
+        {
+          "file": "loulou_walk_side_07.png",
+          "size": [
+            103,
+            202
+          ]
+        }
+      ],
+      "fps": 8,
+      "loop": true
+    },
+    "run_side": {
+      "frames": [
+        {
+          "file": "loulou_run_side_00.png",
+          "size": [
+            99,
+            170
+          ]
+        },
+        {
+          "file": "loulou_run_side_01.png",
+          "size": [
+            100,
+            170
+          ]
+        },
+        {
+          "file": "loulou_run_side_02.png",
+          "size": [
+            100,
+            170
+          ]
+        },
+        {
+          "file": "loulou_run_side_03.png",
+          "size": [
+            96,
+            170
+          ]
+        },
+        {
+          "file": "loulou_run_side_04.png",
+          "size": [
+            96,
+            170
+          ]
+        },
+        {
+          "file": "loulou_run_side_05.png",
+          "size": [
+            100,
+            170
+          ]
+        },
+        {
+          "file": "loulou_run_side_06.png",
+          "size": [
+            96,
+            170
+          ]
+        },
+        {
+          "file": "loulou_run_side_07.png",
+          "size": [
+            96,
+            170
+          ]
+        }
+      ],
+      "fps": 10,
+      "loop": true
+    },
+    "expressions": {
+      "frames": [
+        {
+          "file": "loulou_expressions_00.png",
+          "size": [
+            356,
+            193
+          ]
+        },
+        {
+          "file": "loulou_expressions_01.png",
+          "size": [
+            119,
+            169
+          ]
+        },
+        {
+          "file": "loulou_expressions_02.png",
+          "size": [
+            118,
+            165
+          ]
+        },
+        {
+          "file": "loulou_expressions_03.png",
+          "size": [
+            120,
+            166
+          ]
+        },
+        {
+          "file": "loulou_expressions_04.png",
+          "size": [
+            121,
+            167
+          ]
+        },
+        {
+          "file": "loulou_expressions_05.png",
+          "size": [
+            122,
+            167
+          ]
+        },
+        {
+          "file": "loulou_expressions_06.png",
+          "size": [
+            121,
+            163
+          ]
+        }
+      ],
+      "fps": 1,
+      "loop": false
+    },
+    "interact": {
+      "frames": [
+        {
+          "file": "loulou_interact_00.png",
+          "size": [
+            189,
+            162
+          ]
+        },
+        {
+          "file": "loulou_interact_01.png",
+          "size": [
+            150,
+            162
+          ]
+        },
+        {
+          "file": "loulou_interact_02.png",
+          "size": [
+            152,
+            160
+          ]
+        },
+        {
+          "file": "loulou_interact_03.png",
+          "size": [
+            150,
+            160
+          ]
+        },
+        {
+          "file": "loulou_interact_04.png",
+          "size": [
+            150,
+            160
+          ]
+        },
+        {
+          "file": "loulou_interact_05.png",
+          "size": [
+            147,
+            160
+          ]
+        },
+        {
+          "file": "loulou_interact_06.png",
+          "size": [
+            147,
+            160
+          ]
+        },
+        {
+          "file": "loulou_interact_07.png",
+          "size": [
+            149,
+            160
+          ]
+        }
+      ],
+      "fps": 1,
+      "loop": false
+    },
+    "dynamic": {
+      "frames": [
+        {
+          "file": "loulou_dynamic_00.png",
+          "size": [
+            63,
+            79
+          ]
+        },
+        {
+          "file": "loulou_dynamic_01.png",
+          "size": [
+            67,
+            77
+          ]
+        },
+        {
+          "file": "loulou_dynamic_02.png",
+          "size": [
+            91,
+            63
+          ]
+        },
+        {
+          "file": "loulou_dynamic_03.png",
+          "size": [
+            82,
+            63
+          ]
+        },
+        {
+          "file": "loulou_dynamic_04.png",
+          "size": [
+            138,
+            218
+          ]
+        },
+        {
+          "file": "loulou_dynamic_05.png",
+          "size": [
+            133,
+            217
+          ]
+        },
+        {
+          "file": "loulou_dynamic_06.png",
+          "size": [
+            98,
+            217
+          ]
+        },
+        {
+          "file": "loulou_dynamic_07.png",
+          "size": [
+            131,
+            216
+          ]
+        },
+        {
+          "file": "loulou_dynamic_08.png",
+          "size": [
+            109,
+            216
+          ]
+        }
+      ],
+      "fps": 8,
+      "loop": false
+    },
+    "actions": {
+      "frames": [
+        {
+          "file": "loulou_actions_00.png",
+          "size": [
+            144,
+            196
+          ]
+        },
+        {
+          "file": "loulou_actions_01.png",
+          "size": [
+            149,
+            179
+          ]
+        },
+        {
+          "file": "loulou_actions_02.png",
+          "size": [
+            175,
+            188
+          ]
+        },
+        {
+          "file": "loulou_actions_03.png",
+          "size": [
+            225,
+            169
+          ]
+        },
+        {
+          "file": "loulou_actions_04.png",
+          "size": [
+            185,
+            171
+          ]
+        },
+        {
+          "file": "loulou_actions_05.png",
+          "size": [
+            160,
+            165
+          ]
+        }
+      ],
+      "fps": 4,
+      "loop": false
+    },
+    "poses": {
+      "frames": [
+        {
+          "file": "loulou_poses_00.png",
+          "size": [
+            197,
+            216
+          ]
+        },
+        {
+          "file": "loulou_poses_01.png",
+          "size": [
+            151,
+            193
+          ]
+        },
+        {
+          "file": "loulou_poses_02.png",
+          "size": [
+            197,
+            206
+          ]
+        },
+        {
+          "file": "loulou_poses_03.png",
+          "size": [
+            144,
+            212
+          ]
+        },
+        {
+          "file": "loulou_poses_04.png",
+          "size": [
+            132,
+            203
+          ]
+        },
+        {
+          "file": "loulou_poses_05.png",
+          "size": [
+            166,
+            194
+          ]
+        }
+      ],
+      "fps": 2,
+      "loop": false
+    }
+  }
+}

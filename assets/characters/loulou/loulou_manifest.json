@@ -1,0 +1,141 @@
+{
+  "character": "loulou",
+  "source_size": [
+    1792,
+    2400
+  ],
+  "parts": {
+    "head": {
+      "file": "loulou_head.png",
+      "size": [
+        1220,
+        750
+      ],
+      "pivot": [
+        0.5,
+        0.9
+      ],
+      "pivot_px": [
+        610,
+        675
+      ],
+      "z_order": 5,
+      "source_box": [
+        280,
+        180,
+        1500,
+        930
+      ]
+    },
+    "body": {
+      "file": "loulou_body.png",
+      "size": [
+        1200,
+        620
+      ],
+      "pivot": [
+        0.5,
+        0.12
+      ],
+      "pivot_px": [
+        600,
+        74
+      ],
+      "z_order": 3,
+      "source_box": [
+        300,
+        860,
+        1500,
+        1480
+      ]
+    },
+    "arm_left": {
+      "file": "loulou_arm_left.png",
+      "size": [
+        470,
+        570
+      ],
+      "pivot": [
+        0.9,
+        0.08
+      ],
+      "pivot_px": [
+        423,
+        45
+      ],
+      "z_order": 2,
+      "source_box": [
+        60,
+        830,
+        530,
+        1400
+      ]
+    },
+    "arm_right": {
+      "file": "loulou_arm_right.png",
+      "size": [
+        490,
+        570
+      ],
+      "pivot": [
+        0.1,
+        0.08
+      ],
+      "pivot_px": [
+        49,
+        45
+      ],
+      "z_order": 4,
+      "source_box": [
+        1250,
+        830,
+        1740,
+        1400
+      ]
+    },
+    "leg_left": {
+      "file": "loulou_leg_left.png",
+      "size": [
+        520,
+        990
+      ],
+      "pivot": [
+        0.5,
+        0.03
+      ],
+      "pivot_px": [
+        260,
+        29
+      ],
+      "z_order": 1,
+      "source_box": [
+        370,
+        1380,
+        890,
+        2370
+      ]
+    },
+    "leg_right": {
+      "file": "loulou_leg_right.png",
+      "size": [
+        530,
+        990
+      ],
+      "pivot": [
+        0.5,
+        0.03
+      ],
+      "pivot_px": [
+        265,
+        29
+      ],
+      "z_order": 1,
+      "source_box": [
+        870,
+        1380,
+        1400,
+        2370
+      ]
+    }
+  }
+}

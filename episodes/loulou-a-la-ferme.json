@@ -1,0 +1,471 @@
+{
+  "meta": {
+    "title": "Loulou à la ferme",
+    "episode": 1,
+    "season": 1,
+    "targetAge": "2-5",
+    "totalDurationSeconds": 180,
+    "fps": 30,
+    "resolution": { "width": 1920, "height": 1080 },
+    "language": "fr"
+  },
+
+  "characters": {
+    "loulou": {
+      "name": "Loulou",
+      "type": "protagonist",
+      "asset": "loulou.png",
+      "scale": 0.35,
+      "gender": "female",
+      "voice": {
+        "provider": "gemini-tts",
+        "voiceName": "Puck",
+        "stylePrompt": "Petite fille de 4 ans, voix aiguë, joyeuse et curieuse, enthousiaste",
+        "speed": 0.9
+      },
+      "colors": {
+        "primary": "#FF6B6B",
+        "secondary": "#FFE66D"
+      }
+    },
+    "vache": {
+      "name": "Marguerite",
+      "type": "secondary",
+      "asset": "vache.png",
+      "scale": 0.45,
+      "voice": {
+        "provider": "gemini-tts",
+        "voiceName": "Kore",
+        "stylePrompt": "Vache douce et maternelle, voix grave et chaleureuse, parle lentement",
+        "speed": 0.85
+      },
+      "colors": {
+        "primary": "#FFFFFF",
+        "secondary": "#4A4A4A"
+      }
+    },
+    "poule": {
+      "name": "Cocotte",
+      "type": "secondary",
+      "asset": "poule.png",
+      "scale": 0.2,
+      "voice": {
+        "provider": "gemini-tts",
+        "voiceName": "Leda",
+        "stylePrompt": "Poule fière et rigolote, voix aiguë et rapide, un peu nerveuse",
+        "speed": 1.1
+      },
+      "colors": {
+        "primary": "#D4A574",
+        "secondary": "#FF4444"
+      }
+    },
+    "narrateur": {
+      "name": "Narrateur",
+      "type": "narrator",
+      "voice": {
+        "provider": "gemini-tts",
+        "voiceName": "Orus",
+        "stylePrompt": "Narrateur chaleureux et bienveillant, voix posée de conteur pour enfants, ton doux et rassurant",
+        "speed": 0.85
+      }
+    }
+  },
+
+  "backgrounds": {
+    "maison_loulou": {
+      "description": "Petite maison colorée sur une colline verte, ciel bleu avec nuages ronds, style enfantin plat",
+      "color": "#87CEEB",
+      "ground": "#7BC043"
+    },
+    "chemin_ferme": {
+      "description": "Chemin de terre entre des clôtures en bois, fleurs colorées, ferme rouge au loin",
+      "color": "#87CEEB",
+      "ground": "#8B7355"
+    },
+    "pre_vaches": {
+      "description": "Grand pré vert avec clôtures blanches, grange rouge à droite, ciel ensoleillé",
+      "color": "#87CEEB",
+      "ground": "#7BC043"
+    },
+    "poulailler": {
+      "description": "Petit poulailler en bois avec nids de paille, sol de terre battue, grains éparpillés",
+      "color": "#F5E6CA",
+      "ground": "#C4A882"
+    },
+    "ferme_couchant": {
+      "description": "Vue de la ferme au coucher du soleil, ciel orange et rose, silhouettes douces",
+      "color": "#FF9A56",
+      "ground": "#5C8A3C"
+    }
+  },
+
+  "scenes": [
+    {
+      "id": "intro",
+      "background": "maison_loulou",
+      "durationSeconds": 15,
+      "actions": [
+        {
+          "type": "title_card",
+          "text": "Loulou à la ferme",
+          "startTime": 0,
+          "duration": 4,
+          "animation": "fade_in_bounce"
+        },
+        {
+          "type": "narration",
+          "character": "narrateur",
+          "text": "C'est une belle journée de soleil. Loulou va visiter la ferme de son amie Marcel !",
+          "startTime": 4,
+          "duration": 5
+        },
+        {
+          "type": "enter",
+          "character": "loulou",
+          "from": "left",
+          "to": { "x": 0.3, "y": 0.7 },
+          "startTime": 5,
+          "duration": 2,
+          "animation": "walk"
+        },
+        {
+          "type": "speak",
+          "character": "loulou",
+          "text": "Oh la la ! Je suis tellement contente d'aller à la ferme !",
+          "startTime": 9,
+          "duration": 4,
+          "emotion": "happy",
+          "animation": "bounce_excited"
+        },
+        {
+          "type": "move",
+          "character": "loulou",
+          "to": { "x": 0.8, "y": 0.7 },
+          "startTime": 13,
+          "duration": 2,
+          "animation": "walk"
+        }
+      ]
+    },
+    {
+      "id": "rencontre_vache",
+      "background": "pre_vaches",
+      "durationSeconds": 50,
+      "transition": { "type": "wipe_left", "duration": 1 },
+      "actions": [
+        {
+          "type": "enter",
+          "character": "loulou",
+          "from": "left",
+          "to": { "x": 0.25, "y": 0.7 },
+          "startTime": 0,
+          "duration": 2,
+          "animation": "walk"
+        },
+        {
+          "type": "place",
+          "character": "vache",
+          "position": { "x": 0.7, "y": 0.65 },
+          "startTime": 0,
+          "animation": "idle_chew"
+        },
+        {
+          "type": "speak",
+          "character": "loulou",
+          "text": "Oh ! Bonjour ! Tu es une vache ?",
+          "startTime": 3,
+          "duration": 3,
+          "emotion": "curious"
+        },
+        {
+          "type": "speak",
+          "character": "vache",
+          "text": "Meuuuuh ! Bonjour petite ! Je m'appelle Marguerite.",
+          "startTime": 7,
+          "duration": 4,
+          "emotion": "friendly"
+        },
+        {
+          "type": "speak",
+          "character": "loulou",
+          "text": "Marguerite ! Comme la fleur ! Et qu'est-ce que tu fais, Marguerite ?",
+          "startTime": 12,
+          "duration": 4,
+          "emotion": "happy",
+          "animation": "bounce_excited"
+        },
+        {
+          "type": "speak",
+          "character": "vache",
+          "text": "Moi, je mange de l'herbe toute la journée. Et tu sais quoi ? Ça me permet de faire du bon lait !",
+          "startTime": 17,
+          "duration": 6,
+          "emotion": "proud",
+          "animation": "nod"
+        },
+        {
+          "type": "narration",
+          "character": "narrateur",
+          "text": "Marguerite la vache mange de l'herbe. Et avec cette herbe, elle fabrique du lait. Le lait, c'est ce qu'on met dans les biberons et dans les céréales le matin !",
+          "startTime": 24,
+          "duration": 8
+        },
+        {
+          "type": "speak",
+          "character": "loulou",
+          "text": "Waaah ! C'est toi qui fais le lait de mes céréales ? Merci Marguerite !",
+          "startTime": 33,
+          "duration": 5,
+          "emotion": "amazed",
+          "animation": "jump_joy"
+        },
+        {
+          "type": "speak",
+          "character": "vache",
+          "text": "De rien, petite Loulou ! Meuuuh !",
+          "startTime": 39,
+          "duration": 3,
+          "emotion": "happy",
+          "animation": "nod"
+        },
+        {
+          "type": "speak",
+          "character": "loulou",
+          "text": "Bon, je vais continuer ma visite ! Au revoir Marguerite !",
+          "startTime": 43,
+          "duration": 4,
+          "emotion": "happy",
+          "animation": "wave"
+        },
+        {
+          "type": "move",
+          "character": "loulou",
+          "to": { "x": 1.1, "y": 0.7 },
+          "startTime": 47,
+          "duration": 3,
+          "animation": "walk"
+        }
+      ]
+    },
+    {
+      "id": "rencontre_poule",
+      "background": "poulailler",
+      "durationSeconds": 55,
+      "transition": { "type": "wipe_left", "duration": 1 },
+      "actions": [
+        {
+          "type": "enter",
+          "character": "loulou",
+          "from": "left",
+          "to": { "x": 0.25, "y": 0.7 },
+          "startTime": 0,
+          "duration": 2,
+          "animation": "walk"
+        },
+        {
+          "type": "place",
+          "character": "poule",
+          "position": { "x": 0.65, "y": 0.78 },
+          "startTime": 0,
+          "animation": "peck"
+        },
+        {
+          "type": "speak",
+          "character": "loulou",
+          "text": "Oh ! Et toi, tu es qui ?",
+          "startTime": 3,
+          "duration": 2.5,
+          "emotion": "curious"
+        },
+        {
+          "type": "speak",
+          "character": "poule",
+          "text": "Cot cot cot ! Je suis Cocotte la poule !",
+          "startTime": 6,
+          "duration": 3,
+          "emotion": "proud",
+          "animation": "flap_wings"
+        },
+        {
+          "type": "speak",
+          "character": "loulou",
+          "text": "Bonjour Cocotte ! Et qu'est-ce que tu fais ici ?",
+          "startTime": 10,
+          "duration": 3,
+          "emotion": "happy"
+        },
+        {
+          "type": "speak",
+          "character": "poule",
+          "text": "Moi je fais des œufs ! Regarde, j'en ai fait un ce matin !",
+          "startTime": 14,
+          "duration": 4,
+          "emotion": "proud",
+          "animation": "show_egg"
+        },
+        {
+          "type": "sfx",
+          "sound": "tada",
+          "startTime": 17,
+          "duration": 1
+        },
+        {
+          "type": "narration",
+          "character": "narrateur",
+          "text": "Les poules pondent des œufs. Et avec les œufs, on peut faire plein de bonnes choses : des gâteaux, des omelettes, et même des crêpes !",
+          "startTime": 19,
+          "duration": 8
+        },
+        {
+          "type": "speak",
+          "character": "loulou",
+          "text": "Des crêpes ?! J'adooore les crêpes !",
+          "startTime": 28,
+          "duration": 3,
+          "emotion": "amazed",
+          "animation": "jump_joy"
+        },
+        {
+          "type": "speak",
+          "character": "poule",
+          "text": "Cot cot cot ! Moi aussi j'adore les crêpes !",
+          "startTime": 32,
+          "duration": 3,
+          "emotion": "happy",
+          "animation": "flap_wings"
+        },
+        {
+          "type": "parallel",
+          "startTime": 36,
+          "duration": 4,
+          "actions": [
+            {
+              "type": "animation",
+              "character": "loulou",
+              "animation": "laugh"
+            },
+            {
+              "type": "animation",
+              "character": "poule",
+              "animation": "laugh"
+            }
+          ]
+        },
+        {
+          "type": "speak",
+          "character": "loulou",
+          "text": "Merci pour les œufs, Cocotte ! Au revoir !",
+          "startTime": 41,
+          "duration": 3,
+          "emotion": "happy",
+          "animation": "wave"
+        },
+        {
+          "type": "speak",
+          "character": "poule",
+          "text": "Au revoir Loulou ! Cot cot !",
+          "startTime": 45,
+          "duration": 2.5,
+          "emotion": "happy",
+          "animation": "wave"
+        },
+        {
+          "type": "move",
+          "character": "loulou",
+          "to": { "x": 1.1, "y": 0.7 },
+          "startTime": 48,
+          "duration": 3,
+          "animation": "walk"
+        }
+      ]
+    },
+    {
+      "id": "conclusion",
+      "background": "ferme_couchant",
+      "durationSeconds": 40,
+      "transition": { "type": "fade", "duration": 1.5 },
+      "actions": [
+        {
+          "type": "enter",
+          "character": "loulou",
+          "from": "left",
+          "to": { "x": 0.5, "y": 0.7 },
+          "startTime": 0,
+          "duration": 3,
+          "animation": "walk"
+        },
+        {
+          "type": "speak",
+          "character": "loulou",
+          "text": "Quelle belle journée à la ferme !",
+          "startTime": 4,
+          "duration": 3,
+          "emotion": "happy"
+        },
+        {
+          "type": "narration",
+          "character": "narrateur",
+          "text": "Aujourd'hui, Loulou a appris que Marguerite la vache fait du lait, et que Cocotte la poule fait des œufs. Les animaux de la ferme nous donnent plein de bonnes choses à manger !",
+          "startTime": 8,
+          "duration": 10
+        },
+        {
+          "type": "speak",
+          "character": "loulou",
+          "text": "Et toi, est-ce que tu connais d'autres animaux de la ferme ?",
+          "startTime": 20,
+          "duration": 4,
+          "emotion": "curious",
+          "animation": "look_at_camera"
+        },
+        {
+          "type": "pause",
+          "startTime": 24,
+          "duration": 3,
+          "description": "Pause pour laisser l'enfant répondre"
+        },
+        {
+          "type": "speak",
+          "character": "loulou",
+          "text": "Moi j'ai hâte de revenir à la ferme ! À bientôt les amis !",
+          "startTime": 28,
+          "duration": 4,
+          "emotion": "happy",
+          "animation": "wave"
+        },
+        {
+          "type": "animation",
+          "character": "loulou",
+          "animation": "wave",
+          "startTime": 32,
+          "duration": 3
+        },
+        {
+          "type": "title_card",
+          "text": "FIN",
+          "subtitle": "Loulou revient bientôt !",
+          "startTime": 35,
+          "duration": 5,
+          "animation": "fade_in_out"
+        }
+      ]
+    }
+  ],
+
+  "audio": {
+    "backgroundMusic": {
+      "track": "joyful_farm_theme",
+      "volume": 0.15,
+      "fadeIn": 2,
+      "fadeOut": 3
+    },
+    "sfxLibrary": {
+      "moo": "cow_moo.mp3",
+      "cluck": "chicken_cluck.mp3",
+      "tada": "tada_sound.mp3",
+      "footsteps_grass": "footsteps_grass.mp3",
+      "birds_ambient": "birds_singing.mp3"
+    }
+  }
+}
